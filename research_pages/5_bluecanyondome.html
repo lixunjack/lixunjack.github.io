@@ -38,6 +38,17 @@
       grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     }
 
+    .research-story .figure-grid.bcd-location-grid {
+      align-items: start;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr) !important;
+    }
+
+    .research-story .figure-grid.bcd-location-grid figcaption a {
+      color: var(--accent);
+      display: inline;
+      text-decoration: underline;
+    }
+
     .research-story .figure-grid .bcd-half-figure {
       max-width: 50% !important;
       width: 50% !important;
@@ -59,6 +70,10 @@
 
     @media (max-width: 760px) {
       .research-story .figure-grid.bcd-pair {
+        grid-template-columns: 1fr !important;
+      }
+
+      .research-story .figure-grid.bcd-location-grid {
         grid-template-columns: 1fr !important;
       }
 
@@ -90,22 +105,17 @@
 
       <div class="bcd-opening">
         <p>
-          Hydraulic fracturing pumps fluid into rock to create or widen cracks. At Blue Canyon Dome, we repeatedly sent
-          seismic signals through the rock to track how it changed as pressure rose and after injection stopped
-          (shut-in). On one path, the apparent wave speed changes rapidly at shut-in and then more slowly. Could the quick
-          change reflect crack closure and the slower one, a gradual strengthening of contacts between rough fracture surfaces?
+          Hydraulic fracturing pumps fluid underground to open or widen cracks in rock. Open cracks can make the rock
+          more compliant (less stiff) and slow seismic waves. At Blue Canyon Dome, repeated seismic pulses sent between
+          boreholes tracked the apparent wave-speed response as pressure rose and after pumping stopped (shut-in). During
+          pressure test #2, apparent wave speed fell as pressure built and rose at shut-in; one selected path continued
+          to recover more gradually.
         </p>
 
         <p>
-          Blue Canyon Dome is a small field test in shallow rhyolite, a type of volcanic rock. One well was used for
-          injection and four nearby wells for monitoring. This compact layout lets us compare measurements along
-          individual paths, but it does not show every fracture in the rock.
-        </p>
-
-        <p>
-          The experiment did not rely only on earthquakes. It also sent repeatable seismic signals through the rock and
-          compared each recording with an earlier one. Along a source-receiver path - between where a signal is sent and
-          where it is recorded - did the rock become softer or stiffer during injection, and did it recover afterward?
+          Passive monitoring listens for small earthquakes. Active monitoring sends a controlled, repeatable signal
+          through the rock. Comparing recordings along the same route lets us track changes even when no earthquake
+          occurs.
         </p>
       </div>
 
@@ -122,25 +132,76 @@
       </div>
 
       <ul class="story-highlights">
-        <li><strong>Repeat the signal:</strong> comparing recordings can reveal changes even when no earthquake occurs.</li>
-        <li><strong>Compare paths:</strong> each source-receiver pair samples a different part of the rock.</li>
-        <li><strong>Follow recovery:</strong> seismic changes may continue after injection stops.</li>
+        <li><strong>Active probing:</strong> repeated signals track changes in the rock even when no microearthquakes occur.</li>
+        <li><strong>Compare paths:</strong> each source-to-receiver route samples a different part of the rock.</li>
+        <li><strong>Follow recovery:</strong> on one path, apparent wave speed jumped at shut-in and kept rising more slowly afterward.</li>
       </ul>
+    </section>
+
+    <section id="site-context">
+      <h3>The Field Site: A Shallow Rock Lab at Blue Canyon Dome</h3>
+
+      <p>
+        The experiments took place at Blue Canyon Dome, a shallow borehole site perched on a ridge on Socorro Peak—about
+        four miles west of Socorro and about 80 miles south of Albuquerque, New Mexico.
+      </p>
+
+      <div class="figure-grid story-wide bcd-location-grid">
+        <figure>
+          <a href="5_bluecanyondome/us_locator.svg" target="_blank" rel="noopener noreferrer">
+            <img src="5_bluecanyondome/us_locator.svg" alt="Map of the United States with New Mexico highlighted; the adjacent map gives the local site location.">
+          </a>
+          <figcaption>
+            <strong>New Mexico within the United States</strong><br>
+            New Mexico is highlighted; the next map shows the site near Socorro. State boundaries are from <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener noreferrer">us-atlas v3</a>.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <a href="5_bluecanyondome/subter_location_map.png" target="_blank" rel="noopener noreferrer">
+            <img src="5_bluecanyondome/subter_location_map.png" alt="Regional map showing Blue Canyon Dome near Socorro, about 80 miles south of Albuquerque, with a close-up of the ridge marking drainage paths and the borehole location.">
+          </a>
+          <figcaption>
+            <strong>Regional and field-site detail</strong><br>
+            The regional view locates the site relative to Albuquerque and Socorro; the close-up marks the ridge, drainage paths, and borehole area. Adapted from Figure 3.1 in the <a href="#sources">field-test report listed below</a>.
+          </figcaption>
+        </figure>
+      </div>
+
+      <p>
+        Geologically, the site sits in rhyolite, a volcanic rock, split into two main layers. The top 30 feet is heavily
+        weathered and fractured, while the rock below is more intact with sparse, mostly near-vertical natural cracks.
+        Because the ridge drops off on three sides, the shallow rock is less confined by surrounding rock than it would
+        be deep underground. While deep geothermal reservoirs experience much higher pressures, this ridge offered an
+        accessible field site for testing how rock responds when fluid is pumped in (Knox et al., 2017).
+      </p>
+
+      <p>
+        During hydraulic stimulation for geothermal energy, pumping fluid can open pathways through the rock. These
+        fractures are hidden and hard to map from the surface. To track what happens underground, the field campaign
+        combined several tools: electrical methods to follow fluid movement, fiber-optic cables to sense along the wells,
+        and seismic waves to detect mechanical changes in the rock.
+      </p>
+
+      <p>
+        My focus here is active seismic monitoring during pressure testing. Because the boreholes sit close together,
+        they form a compact test volume where each source-to-receiver path samples a slightly different slice of the rock
+        as pressure rises and falls.
+      </p>
     </section>
 
     <section id="field-lab">
       <h3>1) A Small Field Test With a Clear Question</h3>
 
       <p>
-        At Blue Canyon Dome, one well injected fluid while four nearby wells recorded seismic signals. This compact setup
-        makes it easier to compare a small number of paths than it would be in a large reservoir. It still samples only
-        part of the stimulated rock.
+        We used a central stimulation well and four surrounding monitoring wells labeled N(1), E(2), S(3), and W(4).
+        Repeated signals between these boreholes give us several source-to-receiver paths through the test volume.
       </p>
 
       <p>
-        The question is limited: do repeated seismic waves change as the rock is stimulated, and how do they change
-        afterward? These data do not map the full fracture network or determine all of its mechanical properties. They
-        provide a path-by-path measure of apparent wave-speed change.
+        Earlier site work inferred a main east–west fracture zone. Each source-to-receiver route samples a corridor
+        through the rock, so comparing paths shows how apparent wave speed varies across the test area, including where
+        a route crosses or passes beside that zone.
       </p>
 
       <div class="figure-grid story-medium">
@@ -150,7 +211,7 @@
           </a>
           <figcaption>
             <strong>Well layout and inferred fracture</strong><br>
-            The red line marks the proposed west-east fracture. Dashed lines show seismic paths through the monitored rock.
+            The red line marks the inferred east–west fracture zone. Dashed lines show seismic paths through the monitored rock.
           </figcaption>
         </figure>
       </div>
@@ -160,9 +221,10 @@
       <h3>2) The Injection Schedule</h3>
 
       <p>
-        To interpret seismic changes, we need to know what the injection system was doing at the same time. The test
-        included a baseline, two stimulation stages, and two pressure tests. Here I focus on <strong>pressure test #2</strong>,
-        where we can compare the seismic measurements with pressure and flow before and after injection stops.
+        To interpret the seismic response, we compare it with the pumping history. The campaign included a baseline,
+        two stimulation stages, and two pressure tests. Here we focus on <strong>pressure test #2</strong>. The path 9–17
+        plot below previews the apparent relative velocity change alongside injection pressure; the next two sections
+        explain how the signals were recorded and how this change is estimated.
       </p>
 
       <div class="figure-grid story-wide">
@@ -192,11 +254,11 @@
       <div class="figure-grid story-wide">
         <figure>
           <a href="5_bluecanyondome/monitoring_path_9_17_composite.png" target="_blank" rel="noopener noreferrer">
-            <img src="5_bluecanyondome/monitoring_path_9_17_composite.png" alt="Left: three-dimensional well layout with source and receiver locations and the selected source-receiver path in magenta. Right: apparent relative velocity change in black and pressure in magenta, with a dashed line marking shut-in.">
+            <img src="5_bluecanyondome/monitoring_path_9_17_composite.png" alt="Left: three-dimensional well layout and selected source-receiver path in magenta. Right: apparent relative velocity change in black points and injection pressure in magenta; the dashed line marks shut-in.">
           </a>
           <figcaption>
-            <strong>Selected path and velocity-pressure response</strong><br>
-            Left: The magenta line marks the selected source-receiver path through the monitored rock. Right: Black points show apparent relative velocity change and the magenta line shows pressure; the dashed line marks when injection stops.
+            <strong>Path 9–17 and the pressure-test response</strong><br>
+            Left: Three-dimensional well layout and selected source-receiver path (magenta). Right: Apparent relative velocity change (&Delta;v/v, black points) alongside injection pressure (magenta); the dashed line marks shut-in.
           </figcaption>
         </figure>
       </div>
@@ -206,15 +268,16 @@
       <h3>3) Sending Repeatable Seismic Signals During the Test</h3>
 
       <p>
-        Passive monitoring records waves from earthquakes. Active monitoring adds a controlled source: send a known signal,
-        record it at the monitoring wells, and compare it with earlier recordings. This can reveal changes even when the
-        rock does not produce an earthquake.
+        Passive monitoring listens for waves from earthquakes. Active monitoring uses a controlled source to send a
+        repeatable signal through the rock at regular intervals. Comparing successive recordings can reveal changes in
+        the rock even when no earthquake occurs.
       </p>
 
       <p>
-        Records were collected about once a minute, so we can compare seismic changes with the injection schedule.
-        Individual traces are noisy and short, and compressional (P) and shear (S) waves can overlap. The analysis
-        is therefore done path by path and interpreted cautiously.
+        At Blue Canyon Dome, waveforms were recorded about once a minute, providing a time series across the injection
+        schedule. The wells are close together, so recording windows are short; field noise is present, and direct
+        compressional (P), shear (S), and scattered arrivals can overlap. Rather than picking one arrival, we compare
+        small timing shifts within each waveform along each source-to-receiver path.
       </p>
 
       <div class="figure-grid story-wide">
@@ -234,18 +297,18 @@
       <h3>4) Comparing Repeated Waves to Measure Small Changes</h3>
 
       <p>
-        I use coda-wave interferometry (CWI) to estimate small changes in wave speed. The coda is the later, more scattered
-        tail of a seismic record. CWI compares it in a later recording with the same part of a reference recording from
-        the same source and receiver. If the later recording arrives later, the apparent wave speed is lower; if it arrives
-        sooner, the speed is higher. In shorthand, <strong>&Delta;v/v &asymp; -&Delta;t/t</strong>: &Delta;v/v is the
-        fractional change in apparent wave speed, and &Delta;t/t is the fractional change in travel time.
+        We use coda-wave interferometry (CWI) to measure small timing changes between repeated seismic recordings. The
+        coda is the later, scattered part of a record, containing waves that have travelled through the rock along many
+        routes. We compare each repeat with a baseline recording from the same source and receiver to estimate the
+        fractional travel-time change (&Delta;t/t). If the repeat waveform is delayed, apparent wave speed has fallen;
+        if it arrives earlier, speed has increased. The relationship is written
+        <strong>&Delta;v/v &asymp; -&Delta;t/t</strong>, where &Delta;v/v is the fractional change in apparent wave speed.
       </p>
 
       <p>
-        This is a proxy, not an image of a fracture or a direct measurement of stiffness. Changes in apparent wave speed
-        can indicate changes in rock stiffness - how strongly it resists deformation - but each source-receiver path
-        averages over the rock it crosses. The sign and timing of <strong>&Delta;v/v</strong> are useful clues, but they do
-        not show the exact shape of a fracture.
+        As fluid pressure rises, cracks may open or weaken, making the affected rock more compliant (less stiff) and
+        slowing seismic waves. A fracture zone affects only part of a source-to-receiver path, so the measured
+        <strong>&Delta;v/v</strong> averages across the route. We call it an apparent, path-averaged velocity change.
       </p>
 
       <div class="figure-grid story-medium">
@@ -266,26 +329,26 @@
       <h3>5) Different Paths Show Different Changes</h3>
 
       <p>
-        The paths do not all show the same pattern. Each crosses a different part of the rock, where pressure and stress
-        may change differently. One path can show a different velocity change from another, so the measurements should
-        not be treated as a single image of the whole fracture network.
+        Different source-to-receiver paths show different responses because pressure and stress changes are uneven
+        across the test area. A path crossing the stimulated zone can respond differently from one that passes beside
+        it, so the measurements are best read path by path.
       </p>
 
       <p>
-        On the path shown here, apparent wave speed falls as pressure builds and rises after injection stops. The rise
-        begins quickly and then continues more gradually. One possible explanation is rapid crack closure as pressure
-        falls, followed by slower strengthening of contacts between rough fracture surfaces. These are interpretations of
-        the timing, not direct observations of closure or healing.
+        Along the selected path during pressure test #2, apparent wave speed falls as pressure builds, then rises sharply
+        when pumping stops. It continues to rise more slowly afterward. The sharp change is consistent with pressure
+        release and partial crack closure; the later trend may reflect gradual adjustment and stiffening at contacts
+        between rough fracture surfaces.
       </p>
 
       <div class="figure-grid story-wide">
         <figure>
           <a href="5_bluecanyondome/pressure_test_2_path_composite.png" target="_blank" rel="noopener noreferrer">
-            <img src="5_bluecanyondome/pressure_test_2_path_composite.png" alt="Left: selected source-receiver path used to examine pressure test 2, with its relation to the inferred fracture interpreted from the well geometry. Right: relative velocity change in black and pressure in magenta, with shut-in and a later rising trend marked.">
+          <img src="5_bluecanyondome/pressure_test_2_path_composite.png" alt="Left: selected source-receiver path in magenta within the monitoring-well layout; prior site work inferred a main east-west fracture zone. Right: apparent relative velocity change in black points and injection pressure in magenta; the dashed line marks shut-in and the red line the slower post-shut-in trend.">
           </a>
           <figcaption>
             <strong>Selected path and velocity change around shut-in</strong><br>
-            Left: This path is used to examine the response during pressure test #2; its relation to the inferred fracture is an interpretation of the well geometry. Right: Black points show relative velocity change and the magenta line shows pressure. The points rise sharply at shut-in, then more gradually; the dashed line marks shut-in and the red line marks the later trend.
+            Left: Selected source-receiver path (magenta) within the monitoring-well layout; prior site work inferred a main east–west fracture zone. Right: Apparent relative velocity change (black points) and injection pressure (magenta); the dashed line marks shut-in, and the red line shows the slower post-shut-in trend.
           </figcaption>
         </figure>
       </div>
@@ -314,7 +377,7 @@
 
       <div class="bcd-note">
         <p>
-          <strong>What the timing may mean:</strong> the rapid change after injection stops is consistent with pressure release and crack closure. The slower rise may reflect continued changes at the fracture surfaces, but the seismic records do not show those surfaces directly.
+          <strong>Two recovery timescales:</strong> the measurements show a sharp change at shut-in, followed by a slower rise over the remaining post-injection records.
         </p>
       </div>
     </section>
@@ -323,9 +386,9 @@
       <h3>6) Why Recovery May Continue After Injection Stops</h3>
 
       <p>
-        Rock contains grains, pores, and cracks. A rough fracture does not close across a perfectly flat surface: its two
-        sides touch at scattered points. When pressure falls, some contacts may return quickly while others take longer to
-        settle and strengthen. This offers one possible explanation for a rapid initial change followed by slower recovery.
+        Rock is made of mineral grains, pores, and cracks. When a rough fracture closes, its walls touch at scattered high
+        points called asperities. As pressure falls, some contacts may tighten quickly while others adjust more
+        slowly, changing how stiff the rock is to passing waves.
       </p>
 
       <div class="figure-grid story-medium">
@@ -334,16 +397,17 @@
             <img src="5_bluecanyondome/example_grain.png" alt="Thin section showing a mosaic of mineral grains.">
           </a>
           <figcaption>
-            <strong>Rock grains</strong><br>
-            Examples of rock grains.
+            <strong>Mineral grains in a rock sample</strong><br>
+            A thin-section view of the mineral grains that make up the rock framework.
           </figcaption>
         </figure>
       </div>
 
       <p>
-        Laboratory studies show that the seismic response of rock can continue to change after it is disturbed. That makes
-        slow contact recovery a possible explanation for the Blue Canyon Dome pattern. The field measurements do not,
-        however, show the fracture surfaces healing directly.
+        Laboratory resonance studies show that rock stiffness can keep changing after stress is altered. In rock physics,
+        this time-dependent response is known as slow dynamics; gradual strengthening of grain and fracture
+        contacts, or contact aging, is one possible mechanism. The 2018 resonance study listed below examines
+        related nonlinear elastic behaviour. This offers one possible explanation for the slower recovery after shut-in.
       </p>
 
       <div class="figure-grid story-medium">
@@ -352,8 +416,8 @@
             <img src="5_bluecanyondome/multi-scale.png" alt="Micrograph labeling a grain, a pore, and a fracture front, with 500 micrometres marked.">
           </a>
           <figcaption>
-            <strong>Grains, pores, and a fracture front</strong><br>
-            The image labels a grain, a pore, and a fracture front; the scale is marked as 500 micrometres.
+            <strong>Damage at the grain scale</strong><br>
+            The marked grain, pore, and fracture front show how crack growth relates to the rock's microstructure (scale bar: 500 &mu;m).
           </figcaption>
         </figure>
       </div>
@@ -364,8 +428,8 @@
             <img src="5_bluecanyondome/fracture_RED.png" alt="Schematic of two rough fracture surfaces touching at points, with arrows showing them moving together.">
           </a>
           <figcaption>
-            <strong>Rough fracture surfaces</strong><br>
-            Schematic of rough fracture surface.
+            <strong>Contact across rough fracture walls</strong><br>
+            Schematic of rough walls meeting at scattered high points, or asperities, where contact changes can alter the rock's stiffness.
           </figcaption>
         </figure>
       </div>
@@ -375,22 +439,21 @@
       <h3>7) Why This Monitoring Matters</h3>
 
       <p>
-        Repeated active seismic signals can track changes in the rock even when no earthquake occurs. Because measurements
-        are collected about once a minute, they can be compared with injection pressure and flow to follow how the rock
-        responds during injection and after it stops.
+        Repeated active seismic measurements track changes in the rock even when no earthquake occurs. Compared with
+        pressure and flow records, they help distinguish the immediate response to shut-in from changes that continue
+        during the post-injection period.
       </p>
 
       <p>
-        Used with other measurements, this approach could help researchers monitor fracture behavior during geothermal
-        stimulation, carbon storage, and other subsurface operations. The timing of seismic changes can help guide future
-        monitoring and field experiments.
+        Used with pressure, electrical, or strain measurements, repeated active seismic surveys could help study fracture
+        changes during geothermal projects, underground energy storage, and carbon storage.
       </p>
 
       <div class="bcd-note">
         <p>
-          <strong>A useful next experiment:</strong> test one dominant fracture in a laboratory or small field setting.
-          Use longer waveforms, repeatable sources, and paths selected to distinguish opening, stress changes, closure,
-          and slow recovery.
+          <strong>A useful next experiment:</strong> test a well-characterised fracture in a laboratory block or small
+          field experiment. Record longer traces with highly repeatable ultrasonic or seismic sources, using paths
+          through the rock designed to help separate fracture opening, broader stress changes, and slow contact recovery.
         </p>
       </div>
     </section>
@@ -416,7 +479,7 @@
         <strong>Field-test report:</strong> Knox, H., Ajo-Franklin, J., Johnson, T., Morris, J., Grubelich, M.,
         James, S., Rinehart, A., Preston, L., Vermeul, V., Strickland, C., Knox, J., King, D., and Ulrich, C.
         <em>Imaging fracture networks using joint seismic and electrical change detection techniques</em>.
-        Technical report, Sandia National Laboratories, 2017.
+        SubTER Final Report, Sandia Report 2017-1652, 2017.
       </p>
 
       <div class="bcd-download">
