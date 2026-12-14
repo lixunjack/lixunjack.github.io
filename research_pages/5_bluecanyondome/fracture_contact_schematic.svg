@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-labelledby="title description">
+  <title id="title">Conceptual fracture contact</title>
+  <desc id="description">Two rough fracture surfaces meet at isolated high points called asperities. Arrows indicate compression toward the contacts.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#28759b" />
+    </marker>
+  </defs>
+  <rect width="800" height="360" fill="#ffffff" />
+  <path d="M40 45 H760 V155 L690 142 L625 175 L560 132 L495 188 L430 150 L365 200 L300 145 L240 175 L175 125 L110 145 L40 125 Z"
+        fill="#edf2f4" stroke="#263843" stroke-width="5" stroke-linejoin="round" />
+  <path d="M40 270 L110 245 L175 255 L240 225 L300 245 L365 200 L430 235 L495 200 L560 235 L625 175 L690 225 L760 250 V315 H40 Z"
+        fill="#edf2f4" stroke="#263843" stroke-width="5" stroke-linejoin="round" />
+  <line x1="395" y1="52" x2="395" y2="112" stroke="#28759b" stroke-width="5" marker-end="url(#arrow)" />
+  <line x1="395" y1="308" x2="395" y2="255" stroke="#28759b" stroke-width="5" marker-end="url(#arrow)" />
+  <circle cx="365" cy="200" r="9" fill="#c84e3a" stroke="#ffffff" stroke-width="3" />
+  <circle cx="625" cy="175" r="9" fill="#c84e3a" stroke="#ffffff" stroke-width="3" />
+  <path d="M616 108 L625 166" fill="none" stroke="#c84e3a" stroke-width="3" />
+  <text x="535" y="92" fill="#263843" font-family="Arial, sans-serif" font-size="22">Asperity contact</text>
+  <text x="60" y="84" fill="#263843" font-family="Arial, sans-serif" font-size="20">Upper rock surface</text>
+  <text x="60" y="296" fill="#263843" font-family="Arial, sans-serif" font-size="20">Lower rock surface</text>
+</svg>

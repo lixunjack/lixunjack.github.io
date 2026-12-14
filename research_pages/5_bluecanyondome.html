@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Using Seismic Waves to Monitor Fractured Rock During Hydraulic Fracturing - Jack Li</title>
-  <meta name="description" content="At Blue Canyon Dome, repeated active seismic measurements track apparent velocity changes during a pressure test and after pumping stops.">
+  <title>Seismic Monitoring of Fractured Rock During and After Fluid Injection at Blue Canyon Dome - Jack Li</title>
+  <meta name="description" content="Repeated active-seismic measurements at Blue Canyon Dome track apparent velocity changes along two source–receiver pairs during pressure test 2 and after shut-in.">
   <link rel="stylesheet" href="../assets/css/styles.css">
   <style>
     .bcd-note,
@@ -20,17 +20,6 @@
     .bcd-note p:last-child,
     .bcd-download p:last-child {
       margin-bottom: 0;
-    }
-
-    .research-story figcaption .figure-credit {
-      overflow-wrap: normal !important;
-      white-space: nowrap !important;
-    }
-
-    .research-story figcaption .figure-credit a {
-      display: inline !important;
-      overflow-wrap: normal !important;
-      white-space: nowrap !important;
     }
 
     .bcd-opening {
@@ -54,7 +43,7 @@
       grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr) !important;
     }
 
-    .research-story .figure-grid.bcd-location-grid figcaption a {
+    .research-story figcaption a {
       color: var(--accent);
       display: inline;
       text-decoration: underline;
@@ -117,7 +106,7 @@
         <a class="back-link" href="../index.html#research">&larr; Back to Main Page</a>
       </p>
 
-      <h2>Using Seismic Waves to Monitor Fractured Rock During Hydraulic Fracturing</h2>
+      <h2>Seismic Monitoring of Fractured Rock During and After Fluid Injection at Blue Canyon Dome</h2>
 
       <div class="bcd-opening">
         <p>
@@ -127,21 +116,23 @@
         </p>
 
         <p>
-          Passive seismic methods use signals already present, such as small earthquakes or ambient seismic noise.
-          Active seismic monitoring sends controlled, repeatable pulses through the rock. Comparing recordings from
-          the same source–receiver pair can reveal changes in the rock’s seismic response without waiting for an
-          earthquake.
+          Passive seismic monitoring records waves from sources such as small earthquakes or uses ambient seismic
+          noise. Active monitoring instead uses a controlled source to transmit repeatable pulses through the rock.
+          Comparing recordings from the same source–receiver pair can reveal changes in the sampled rock’s seismic
+          response without waiting for an earthquake.
         </p>
 
         <p>
-          I analysed existing Blue Canyon Dome seismic data and calculated apparent relative velocity changes for two
-          source–receiver pairs. This post focuses on the campaign’s second pressure test.
+          I analysed existing Blue Canyon Dome seismic data to estimate apparent relative velocity changes for two
+          source–receiver pairs during the campaign’s second pressure test.
         </p>
 
-        <p>
-          <strong>Research question:</strong> Can repeated active seismic measurements detect how the fractured test
-          volume responds as injection pressure rises and after pumping stops?
-        </p>
+        <div class="bcd-note">
+          <p>
+            <strong>Research question:</strong> How did apparent relative velocity change along the two source–receiver
+            pairs as well pressure rose and after pumping stopped?
+          </p>
+        </div>
       </div>
     </section>
 
@@ -150,7 +141,8 @@
 
       <p>
         The experiments took place at Blue Canyon Dome on Socorro Peak in New Mexico, USA. The site is about 6 km
-        (4 miles) west of Socorro and about 130 km (80 miles) south of Albuquerque.
+        (4 miles) west of Socorro and about 130 km (80 miles) south of Albuquerque
+        (<a href="#knox-2017">Knox et al., 2017</a>).
       </p>
 
       <div class="figure-grid story-wide bcd-location-grid">
@@ -160,7 +152,8 @@
           </a>
           <figcaption>
             <strong>Blue Canyon Dome in New Mexico</strong><br>
-            New Mexico is highlighted. State boundaries are from <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener noreferrer">us-atlas v3</a>.
+            New Mexico is highlighted. The locator was prepared for this page using state-boundary data from
+            <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener noreferrer">us-atlas v3</a>.
           </figcaption>
         </figure>
 
@@ -176,19 +169,19 @@
       </div>
 
       <p>
-        The site is underlain by rhyolite, a volcanic rock. The upper 9 m (about 30 ft) is weathered and fractured.
-        Below this layer, the rock is more intact and contains relatively few natural fractures, most of them near
-        vertical. The ridge slopes away on three sides. This shallow test site is less confined than rock at depth and
-        provides a field setting distinct from a deep geothermal reservoir
+        The site is underlain by rhyolite, a volcanic rock. This rhyolite is weathered and fractured to a depth of about
+        9 m (30 ft). Beneath this layer, the rock is more intact and contains relatively few natural fractures, most of
+        which are nearly vertical. The ridge slopes away on three sides. The rock at this shallow site is less
+        confined than rock in a deep geothermal reservoir, making Blue Canyon Dome a distinct field setting for
+        studying fracture response
         (<a href="#knox-2017">Knox et al., 2017</a>).
       </p>
 
       <p>
-        In geothermal projects, hydraulic stimulation injects fluid to open or extend fractures and create pathways
-        for flow. Fracture geometry is difficult to infer from surface measurements alone. During the Blue Canyon Dome
-        campaign, researchers used electrical measurements to track fluid movement and seismic measurements to detect
-        changes in the rock’s mechanical response (<a href="#knox-2017">Knox et al., 2017</a>). Here, I focus on the
-        active seismic measurements during pressure test 2.
+        In geothermal projects, fluid is injected under pressure to open or extend fractures and create flow paths.
+        Fracture geometry is difficult to infer from surface measurements alone. During the Blue Canyon Dome campaign,
+        researchers used electrical measurements to track fluid movement and seismic measurements to detect changes
+        in the rock’s mechanical response (<a href="#knox-2017">Knox et al., 2017</a>).
       </p>
     </section>
 
@@ -196,42 +189,31 @@
       <h3>1) Configuration of the Test Site</h3>
 
       <p>
-        A central stimulation well injected fluid into the test volume. Four surrounding vertical monitoring wells
-        housed seismic source or receiver arrays. The site photograph labels them N(1), E(2), S(3), and W(4). Different
-        source–receiver pairs sample distinct, partly overlapping regions of the test volume.
+        Fluid was injected into the test volume through a central stimulation well. Four surrounding vertical
+        monitoring wells housed seismic source or receiver arrays. The project layout identifies them as N(1), E(2),
+        S(3), and W(4); the source and receiver arrays were placed downhole. Different source–receiver pairs sampled
+        distinct, partly overlapping regions of the test volume.
       </p>
 
-      <div class="figure-grid story-wide">
-        <figure class="bcd-half-figure">
-          <a href="5_bluecanyondome/fieldGeometry.PNG" target="_blank" rel="noopener noreferrer">
-            <img src="5_bluecanyondome/fieldGeometry.PNG" alt="Photo of the site with the surface locations of monitoring wells N(1), E(2), S(3), and W(4) labelled.">
-          </a>
-          <figcaption>
-            <strong>Monitoring wells at Blue Canyon Dome</strong><br>
-            The labels identify the four well locations at the surface; seismic source and receiver arrays are placed downhole.
-            Project field photograph; campaign context is described by <a href="#knox-2017">Knox et al. (2017)</a>.
-          </figcaption>
-        </figure>
-      </div>
-
       <p>
-        Earlier site work inferred a pre-existing east–west fracture zone
-        (<a href="#knox-2017">Knox et al., 2017</a>). Some source–receiver paths cross the inferred zone, while others
-        pass beside it. The schematic shows the horizontal layout only; it does not resolve the fracture zone’s depth
-        or dip.
+        Earlier investigations suggested the presence of a pre-existing east–west fracture zone
+        (<a href="#knox-2017">Knox et al., 2017</a>). In plan view, some projected source–receiver paths cross this
+        inferred zone, whereas others pass beside it. The schematic below shows horizontal projections only; it does
+        not resolve the fracture zone’s depth or dip.
       </p>
 
       <div class="figure-grid story-medium">
         <figure class="bcd-half-figure">
           <a href="5_bluecanyondome/overview_maincrack.png" target="_blank" rel="noopener noreferrer">
-            <img src="5_bluecanyondome/overview_maincrack.png" alt="Top-down schematic of the monitoring wells, selected horizontal seismic paths, and an inferred east–west fracture-zone orientation.">
+            <img src="5_bluecanyondome/overview_maincrack.png" alt="Top-down project schematic of monitoring wells, selected projected seismic paths, and the inferred east–west orientation of a fracture zone.">
           </a>
           <figcaption>
             <strong>Well layout and inferred fracture-zone orientation</strong><br>
-            This is a top-down projection of a three-dimensional test volume. The red line marks the inferred
-            east–west orientation of a pre-existing fracture zone, not a mapped fracture trace. Dashed lines show
-            horizontal projections of selected seismic paths. The drawing does not show depth or fracture dip.
-            The orientation is discussed in <a href="#knox-2017">Knox et al. (2017)</a>.
+            Redrawn from the research team’s <a href="5_bluecanyondome/BlueCanyonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">Center for Wave Phenomena presentation</a>;
+            the red line marks an inferred east–west orientation, not a mapped fracture trace. Dashed lines show
+            horizontal projections of selected paths. The drawing does not show depth or dip; the fracture-zone
+            interpretation is discussed in
+            <a href="#knox-2017">Knox et al. (2017)</a>.
           </figcaption>
         </figure>
       </div>
@@ -241,22 +223,10 @@
       <h3>2) The Injection Procedure</h3>
 
       <p>
-        Pressure and injection-rate records show when pumping began and stopped. I compare their timing with apparent
-        seismic-velocity changes. The campaign included a baseline, two stimulation stages, and two pressure tests;
-        this post focuses on <strong>the second pressure test</strong>.
+        The campaign began with a baseline, followed by stimulation stage 1 and pressure test 1, then stimulation
+        stage 2 and pressure test 2 (<a href="#knox-2017">Knox et al., 2017</a>). The plot below shows the pressure
+        and injection rate during test 2, which I compared with the seismic measurements.
       </p>
-
-      <div class="figure-grid story-wide bcd-compact-figure-grid">
-        <figure>
-          <a href="5_bluecanyondome/operation_of_injOp.PNG" target="_blank" rel="noopener noreferrer">
-            <img src="5_bluecanyondome/operation_of_injOp.PNG" alt="Schematic sequence from baseline through two stimulation stages and two pressure tests.">
-          </a>
-          <figcaption>
-            <strong>Test sequence</strong><br>
-            The schematic shows the baseline, two stimulation stages, and two pressure tests. This post describes the second pressure test.
-          </figcaption>
-        </figure>
-      </div>
 
       <div class="figure-grid story-wide bcd-compact-figure-grid">
         <figure>
@@ -266,8 +236,10 @@
           <figcaption>
             <strong>Well pressure and fluid injection rate during pressure test 2</strong><br>
             Measured well pressure (red) rises while fluid is pumped into the stimulation well. About 80 minutes into
-            the test, pumping stops and the well is shut in: the injection rate (blue) falls to zero and measured well
-            pressure begins to decline. This record does not measure pressure throughout the fracture network.
+            the test, pumping stops and the well is shut in (closed): the injection rate (blue) falls to zero and
+            measured well pressure begins to decline. This record does not measure pressure throughout the fracture
+            network. Campaign measurements are shown in the
+            <a href="5_bluecanyondome/BlueCanyonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">CWP presentation</a>.
           </figcaption>
         </figure>
       </div>
@@ -277,17 +249,16 @@
       <h3>3) Repeated Active Seismic Measurements During Injection</h3>
 
       <p>
-        A controlled source sends repeatable seismic pulses, and receivers in the monitoring wells record the
-        resulting waveforms. The records shown contain repeated measurements at roughly one-minute intervals.
-        Comparing waveforms from the same source–receiver pair can reveal changes in the rock’s seismic response; it
-        does not image a fracture directly.
+        A controlled source sent repeatable seismic pulses, and receivers in the monitoring wells recorded the
+        resulting waveforms at roughly one-minute intervals. Comparing waveforms from the same source–receiver pair
+        revealed changes in the rock’s seismic response; it did not image a fracture directly.
       </p>
 
       <p>
-        Noise and overlapping P-wave, S-wave, and scattered arrivals make individual arrival times difficult to pick
-        reliably in these records. I therefore compare changes in repeated waveforms rather than interpreting a
-        single picked arrival. The interval between repeated pulses is distinct from the length of each recording
-        window.
+        Noise, scattering, and overlap between P-wave and S-wave arrivals made individual arrival times difficult to
+        pick reliably in these records. I therefore compared the coda of each repeated waveform with that of a
+        reference recording from the same source–receiver pair. The interval between repeated pulses is distinct from
+        the length of each recording window.
       </p>
 
       <div class="figure-grid story-wide">
@@ -298,8 +269,10 @@
           <figcaption>
             <strong>Repeated seismic recordings</strong><br>
             Left: source and receiver positions. Right: the horizontal axis is elapsed time during the pressure test
-            (HF Epoch, min); the vertical axis is seismic time after each source pulse (ms). Rows are successive
-            recordings, roughly one minute apart in the interval shown.
+            (HF Epoch, min), and the vertical axis is seismic time after each source pulse (ms). From left to right,
+            successive columns show recordings acquired roughly one minute apart in the interval shown. The data
+            visualization is included in the
+            <a href="5_bluecanyondome/BlueCanyonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">CWP presentation</a>.
           </figcaption>
         </figure>
       </div>
@@ -322,18 +295,19 @@
           <figcaption>
             <strong>Coda wave interferometry in published waveforms</strong><br>
             The upper inset shows nearly coincident first arrivals; the lower inset shows a time-shifted coda.
-            <span class="figure-credit">Illustration from <a href="https://doi.org/10.1126/science.1070015" target="_blank" rel="noopener noreferrer">Snieder et al. (2002)</a>.</span>
+            <span class="figure-credit">Reproduced from <a href="https://doi.org/10.1126/science.1070015" target="_blank" rel="noopener noreferrer">Snieder et al. (2002)</a>.</span>
           </figcaption>
         </figure>
       </div>
 
       <p>
-        For each source–receiver pair, I compare repeated waveforms with a reference recording for that pair. The
-        precise acquisition time of each reference is not specified here. A coda feature that arrives later indicates
-        a longer travel time and a lower apparent velocity; an earlier arrival indicates the reverse. For small
-        changes, <strong>&Delta;v/v &approx; &minus;&Delta;t/t</strong>, where <em>t</em> is the reference lapse time
-        after the source pulse and &Delta;<em>t</em> is the time shift relative to the reference. A positive time shift
-        denotes a delay and therefore a negative apparent velocity change.
+        I used a reference recording for each source–receiver pair. For each pair, <strong>&Delta;v/v = 0</strong>
+        denotes no apparent velocity change relative to its selected reference. The timing of that reference is not
+        established as pre-injection, so zero should not be read as the pre-injection state. A coda feature that
+        arrives later indicates a longer travel time and a lower apparent velocity; an earlier arrival indicates the
+        reverse. For small changes, <strong>&Delta;v/v &approx; &minus;&Delta;t/t</strong>, where <em>t</em> is the
+        reference lapse time after the source pulse and &Delta;<em>t</em> is the time shift relative to the
+        reference. A positive time shift denotes a delay and therefore a negative apparent velocity change.
       </p>
 
       <p>
@@ -347,10 +321,10 @@
       <h3>5) Seismic Response Along Two Source–Receiver Pairs</h3>
 
       <p>
-        For source–receiver pair 9–17, the apparent relative velocity change (&Delta;v/v) fluctuates during pressure
-        build-up. After shut-in, it moves above the pair’s reference value and remains comparatively steady over most
-        of the interval shown. Positive values mean an increase relative to that reference, not necessarily an
-        increase from the immediately preceding measurement.
+        For pair 9–17, &Delta;v/v fluctuated as measured well pressure rose. After shut-in, it became positive and
+        remained comparatively steady over most of the interval shown. Positive values indicate a higher apparent
+        velocity than in the reference recording, not necessarily an increase from the immediately preceding
+        measurement.
       </p>
 
       <div class="figure-grid story-wide">
@@ -362,18 +336,18 @@
             <strong>Pair 9–17 during pressure test 2</strong><br>
             Left: the selected pair is highlighted in the well layout. Right: black points show &Delta;v/v and the
             magenta curve shows measured well pressure; the dashed vertical line marks shut-in.
-            <span>Apparent velocity changes calculated by Jack Li; see the <a href="5_bluecanyondome/BlueCayonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">Center for Wave Phenomena (CWP) presentation package</a>.</span>
+            <span>Apparent velocity changes calculated by Jack Li; see the <a href="5_bluecanyondome/BlueCanyonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">Center for Wave Phenomena (CWP) presentation package</a>.</span>
           </figcaption>
         </figure>
       </div>
 
       <p>
-        The second pair, 19–21, crosses the central part of the test volume. Its apparent velocity decreased as injection
-        pressure rose, increased sharply in the first plotted measurements around shut-in, and then rose more gradually
-        over the rest of the record. The increase coincided with falling measured well pressure. Partial fracture
-        closure is one possible explanation, but fracture aperture was not measured and well pressure is not a direct
-        measure of pressure throughout the fracture network. The record does not show a full return to its reference
-        value or establish the same response on every pair.
+        Pair 19–21 showed a different pattern. As measured well pressure rose, &Delta;v/v decreased. The relative
+        velocity change rose sharply in the first plotted measurements around shut-in, then increased more gradually
+        as measured well pressure fell. It passed above zero later in the displayed interval. This crossing is not
+        evidence of a return to pre-injection conditions because the reference is not known to represent that state.
+        Partial fracture closure could explain the rise, but fracture aperture was not measured and stimulation-well
+        pressure is not a direct measure of pressure throughout the fracture network.
       </p>
 
       <div class="figure-grid story-wide">
@@ -385,8 +359,8 @@
             <strong>Pair 19–21 and velocity change around shut-in</strong><br>
             Left: the selected central pair is highlighted in the well layout. Right: black points show &Delta;v/v,
             the magenta curve shows measured well pressure, the dashed vertical line marks shut-in, and the red line
-            traces the later rising trend without implying a fitted model.
-            <span>Apparent velocity changes calculated by Jack Li; see the <a href="5_bluecanyondome/BlueCayonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">CWP presentation package</a>.</span>
+            traces the later rising trend as a visual guide, not a model fit.
+            <span>Apparent velocity changes calculated by Jack Li; see the <a href="5_bluecanyondome/BlueCanyonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">CWP presentation package</a>.</span>
           </figcaption>
         </figure>
       </div>
@@ -399,6 +373,7 @@
           <figcaption>
             <strong>Rapid increase around shut-in</strong><br>
             The marker highlights the sharp increase in apparent velocity in the first plotted measurements after shut-in.
+            Plot shown in the <a href="5_bluecanyondome/BlueCanyonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">CWP presentation package</a>.
           </figcaption>
         </figure>
 
@@ -408,26 +383,20 @@
           </a>
           <figcaption>
             <strong>Later increase after shut-in</strong><br>
-            Apparent relative velocity change rises more gradually over the displayed post-shut-in interval; the plot does not show a return to the reference value.
+            Apparent relative velocity change rises gradually and passes above its zero reference later in the displayed interval.
+            Plot shown in the <a href="5_bluecanyondome/BlueCanyonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">CWP presentation package</a>.
           </figcaption>
         </figure>
       </div>
 
-      <div class="bcd-note">
-        <p>
-          Along pair 19–21, the plotted record shows a sharp increase around shut-in followed by a slower rise. These
-          different rates of change are descriptive; they are not fitted time constants.
-        </p>
-      </div>
     </section>
 
     <section id="healing">
-      <h3>6) Why Might Apparent Velocity Increase After Shut-In?</h3>
+      <h3>6) Possible Mechanisms for the Post-Shut-In Increase</h3>
 
       <p>
-        Why might apparent velocity continue to increase after pumping stops? Rock contains mineral grains, pores, and
-        fractures. A thin-section image can illustrate these grain-scale features, although the specimen shown here is
-        not identified as a Blue Canyon Dome sample in the available source material.
+        Rock contains mineral grains, pores, and fractures. The thin-section image below shows Red Meule sandstone from
+        a laboratory specimen; it is not a sample from Blue Canyon Dome.
       </p>
 
       <div class="figure-grid story-medium">
@@ -436,39 +405,27 @@
             <img src="5_bluecanyondome/example_grain.png" alt="Thin-section image showing a mosaic of mineral grains in contrasting colours.">
           </a>
           <figcaption>
-            <strong>Mineral grains in a thin section</strong><br>
-            This illustrative image shows mineral grains; the sample source is not identified in the available materials.
-          </figcaption>
-        </figure>
-      </div>
-
-      <div class="figure-grid story-medium">
-        <figure class="bcd-half-figure">
-          <a href="5_bluecanyondome/multi-scale.png" target="_blank" rel="noopener noreferrer">
-            <img src="5_bluecanyondome/multi-scale.png" alt="Micrograph labelled with a grain, a pore, and a fracture front; the scale bar is 500 micrometres.">
-          </a>
-          <figcaption>
-            <strong>Grain-scale features</strong><br>
-            The source image labels a grain, a pore, and a fracture front. Scale bar: 500 &micro;m.
+            <strong>Thin section of Red Meule sandstone</strong><br>
+            Reproduced in the CWP presentation from <a href="#riviere-2015">Rivière et al. (2015)</a>; this is not a Blue Canyon Dome sample.
           </figcaption>
         </figure>
       </div>
 
       <p>
-        Rough fracture surfaces meet at scattered high points called asperities. Changes in the number and stiffness of
-        these contacts can alter how elastic waves travel through rock. This is one possible explanation for a change
-        in apparent velocity, but the field measurements do not observe the contacts directly.
+        Rough fracture surfaces touch at isolated high points called asperities. Changes in the number or stiffness of
+        these contacts can affect wave speed. The field measurements do not resolve individual contacts, so contact
+        strengthening is one possible explanation for the slower post-shut-in increase, not a demonstrated mechanism.
+        Continued pressure redistribution could also contribute.
       </p>
 
       <div class="figure-grid story-medium">
         <figure class="bcd-half-figure">
-          <a href="5_bluecanyondome/fracture_RED.png" target="_blank" rel="noopener noreferrer">
-            <img src="5_bluecanyondome/fracture_RED.png" alt="Schematic showing two rough fracture surfaces approaching and touching at scattered asperities.">
+          <a href="5_bluecanyondome/fracture_contact_schematic.svg" target="_blank" rel="noopener noreferrer">
+            <img src="5_bluecanyondome/fracture_contact_schematic.svg" alt="Two rough fracture surfaces touch at isolated asperities under compression.">
           </a>
           <figcaption>
             <strong>Contact between rough fracture surfaces</strong><br>
-            The surfaces meet at scattered high points, or asperities. This conceptual schematic illustrates a possible
-            grain-contact mechanism; it is not a direct observation from the field test.
+            Two rough fracture surfaces meet at isolated high points called asperities.
           </figcaption>
         </figure>
       </div>
@@ -478,24 +435,24 @@
         perturbation or shaking, a time-dependent behaviour known as slow dynamics
         (<a href="https://doi.org/10.1103/PhysRevB.97.144301" target="_blank" rel="noopener noreferrer">Li et al., 2018</a>).
         Gradual strengthening of grain or fracture contacts, sometimes called contact ageing, is one possible
-        explanation for the slower rise in the field record. The measurements do not establish this mechanism, and
-        continuing pressure redistribution could also contribute.
+        explanation for the slower rise in the field record. The measurements do not establish this mechanism.
       </p>
     </section>
 
     <section id="limits">
-      <h3>7) Why Seismic Monitoring Matters for Hydraulic Fracturing</h3>
+      <h3>7) What the Measurements Add</h3>
 
       <p>
-        The flow-rate record shows when pumping stopped. Repeated active seismic measurements show that apparent
-        velocity along pair 19–21 increased sharply around shut-in and continued to rise more gradually in the records
-        that followed.
+        The injection-rate record identifies when pumping stopped. Along pair 19–21, apparent relative velocity rose
+        sharply around shut-in, then increased more gradually and passed above its pair-specific zero reference later
+        in the displayed interval. Pair 9–17 also became positive after shut-in but remained comparatively steady.
+        This contrast shows why measurements along more than one source–receiver pair are useful; neither response
+        identifies the fracture mechanism.
       </p>
 
       <p>
-        Repeated measurements along fixed paths could complement pressure, electrical, or strain monitoring to track
-        stiffness changes during geothermal stimulation, injection and withdrawal at underground energy-storage sites,
-        and pressure changes during geological carbon storage. The shallow Blue Canyon Dome test demonstrates
+        Repeated measurements along fixed paths could complement pressure, electrical, or strain monitoring during
+        geothermal stimulation, underground energy storage, and geological carbon storage. This shallow test shows
         sensitivity to change in the sampled rock; it does not show that seismic measurements alone can determine
         fracture geometry or achieve the same sensitivity at reservoir scale.
       </p>
@@ -516,16 +473,14 @@
 
       <p>
         <strong>Snieder et al. (2002):</strong> R. Snieder, A. Gr&ecirc;t, H. Douma, and J. Scales.
-        <a href="https://doi.org/10.1126/science.1070015" target="_blank" rel="noopener noreferrer">
-          Coda wave interferometry for estimating nonlinear behavior in seismic velocity
-        </a>. <em>Science</em>, 295, 2253–2255.
+        <a href="https://doi.org/10.1126/science.1070015" target="_blank" rel="noopener noreferrer">Coda wave interferometry for estimating nonlinear behavior in seismic velocity</a>.
+        <em>Science</em>, 295, 2253–2255.
       </p>
 
       <p>
         <strong>Li et al. (2018):</strong> X. Li, C. Sens-Sch&ouml;nfelder, and R. Snieder.
-        <a href="https://doi.org/10.1103/PhysRevB.97.144301" target="_blank" rel="noopener noreferrer">
-          Nonlinear elasticity in resonance experiments
-        </a>. <em>Physical Review B</em>, 97, 144301.
+        <a href="https://doi.org/10.1103/PhysRevB.97.144301" target="_blank" rel="noopener noreferrer">Nonlinear elasticity in resonance experiments</a>.
+        <em>Physical Review B</em>, 97, 144301.
       </p>
 
       <p id="knox-2017">
@@ -535,16 +490,16 @@
         SubTER Final Report, Sandia Report 2017-1652.
       </p>
 
-      <p>
-        <strong>Illustration note:</strong> The thin-section images and fracture-contact schematic are used to explain
-        grain-scale concepts, not as direct observations from Blue Canyon Dome. Their original specimen and image
-        citations are not identified in the available figure materials.
+      <p id="riviere-2015">
+        <strong>Rivière et al. (2015):</strong> J. Rivière, P. Shokouhi, R. A. Guyer, and P. A. Johnson.
+        <em>A set of measures for the systematic classification of the nonlinear elastic behavior of disparate rocks</em>.
+        <em>Journal of Geophysical Research: Solid Earth</em>, 120, 1587–1604.
       </p>
 
       <div class="bcd-download">
         <p>
           <strong>Presentation slides:</strong>
-          <a href="5_bluecanyondome/BlueCayonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">Download Jack Li’s Center for Wave Phenomena presentation (PDF in a ZIP archive)</a>.
+          <a href="5_bluecanyondome/BlueCanyonDome_CWP_Presentation_JackLi.zip" target="_blank" rel="noopener noreferrer">Download Jack Li’s Center for Wave Phenomena presentation (PDF in a ZIP archive)</a>.
         </p>
       </div>
     </section>
